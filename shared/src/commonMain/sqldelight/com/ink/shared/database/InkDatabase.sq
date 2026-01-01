@@ -1,0 +1,45 @@
+-- Journal Entries Table
+CREATE TABLE IF NOT EXISTS journal_entry (
+    id TEXT NOT NULL PRIMARY KEY,
+    timestamp INTEGER NOT NULL,
+    content TEXT NOT NULL,
+    created_at INTEGER NOT NULL,
+    updated_at INTEGER NOT NULL
+);
+
+-- Index for efficient sorting by timestamp
+CREATE INDEX IF NOT EXISTS idx_timestamp ON journal_entry(timestamp DESC);
+
+-- Queries
+selectAll:
+SELECT *
+FROM journal_entry
+ORDER BY timestamp DESC;
+
+selectById:
+SELECT *
+FROM journal_entry
+WHERE id = ?;
+
+insert:
+INSERT OR REPLACE INTO journal_entry(id, timestamp, content, created_at, updated_at)
+VALUES (?, ?, ?, ?, ?);
+
+updateContent:
+UPDATE journal_entry
+SET content = ?,
+    updated_at = ?
+WHERE id = ?;
+
+updateTimestamp:
+UPDATE journal_entry
+SET timestamp = ?,
+    updated_at = ?
+WHERE id = ?;
+
+deleteById:
+DELETE FROM journal_entry
+WHERE id = ?;
+
+count:
+SELECT COUNT(*) FROM journal_entry;

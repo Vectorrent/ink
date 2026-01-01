@@ -1,0 +1,70 @@
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+.gradletasknamecache
+
+# Kotlin
+*.kotlin_module
+*.kotlin_metadata
+.kotlin/
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/kotlinc.xml
+.idea/gradle.xml
+.idea/misc.xml
+out/
+
+# SQLDelight
+shared/src/commonMain/sqldelight/databases/
+
+# Signing files
+keystore.properties
+*.jks
+*.keystore
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+.directory
+
+# Logs
+*.log
+
+# Other
+.project
+.classpath
+.settings/
+bin/
+target/
